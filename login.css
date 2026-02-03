@@ -1,0 +1,120 @@
+:root {
+            --cyber-navy: #0A192F;
+            --cyber-blue: #007BFF;
+            --neon-green: #28A745;
+            --alert-red: #DC3545;
+            --soft-white: #EAEAEA;
+            --gray-400: #9ca3af;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--cyber-navy);
+            color: var(--soft-white);
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+            background-image: radial-gradient(ellipse at 50% 0%, rgba(0, 123, 255, 0.2) 0%, transparent 70%),
+                              radial-gradient(ellipse at 100% 100%, rgba(40, 167, 69, 0.15) 0%, transparent 60%);
+        }
+        .login-container {
+            width: 100%;
+            max-width: 420px;
+            position: relative;
+            overflow: hidden;
+        }
+        .form-container {
+            background: rgba(10, 25, 47, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 123, 255, 0.2);
+            border-radius: 1rem;
+            padding: 2.5rem;
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .form-header { text-align: center; margin-bottom: 2rem; }
+        .form-header h1 { font-size: 2rem; font-weight: 700; }
+        .form-header p { color: var(--gray-400); margin-top: 0.5rem; }
+        .input-group { position: relative; margin-bottom: 1.5rem; }
+        .input-field {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(10, 25, 47, 0.8);
+            border: 1px solid rgba(0, 123, 255, 0.3);
+            border-radius: 0.5rem;
+            color: var(--soft-white);
+            font-size: 1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .input-field:focus {
+            outline: none;
+            border-color: var(--cyber-blue);
+            box-shadow: 0 0 10px var(--cyber-blue);
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            border: none;
+            background-color: var(--cyber-blue);
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .submit-btn:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 15px var(--cyber-blue);
+        }
+        .toggle-form { text-align: center; margin-top: 1.5rem; }
+        .toggle-btn { 
+            color: var(--neon-green); 
+            font-weight: 600; 
+            border: 1px solid var(--neon-green);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s;
+        }
+        .toggle-btn:hover {
+            background-color: var(--neon-green);
+            color: var(--cyber-navy);
+            box-shadow: 0 0 15px var(--neon-green);
+        }
+        #signup-form, #reset-form { display: none; }
+        .privacy-info {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background: rgba(10, 25, 47, 0.5);
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--gray-400);
+            line-height: 1.5;
+        }
+        .privacy-info strong { color: var(--neon-green); }
+        .message-box {
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            font-weight: 600;
+            display: none;
+        }
+        .message-box.success { background-color: rgba(40, 167, 69, 0.3); border: 1px solid var(--neon-green); color: var(--neon-green); }
+        .message-box.error { background-color: rgba(220, 53, 69, 0.3); border: 1px solid var(--alert-red); color: var(--alert-red); }
+        .forgot-password-link {
+            display: block;
+            text-align: right;
+            margin-top: -1rem;
+            margin-bottom: 1.5rem;
+            color: var(--gray-400);
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+        .forgot-password-link:hover {
+            color: var(--soft-white);
+        }

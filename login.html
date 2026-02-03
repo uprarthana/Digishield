@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Sign Up - </title>
+    <link href="login.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="form-container">
+            <!-- Login Form -->
+            <form id="login-form">
+                <div class="form-header">
+                    <h1>Welcome Back</h1>
+                    <p>Sign in to continue to DigiShield</p>
+                </div>
+                <div id="login-message" class="message-box"></div>
+                <div class="input-group">
+                    <input type="email" id="login-email" class="input-field" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="login-password" class="input-field" placeholder="Password" required>
+                </div>
+                <a href="#" id="show-reset" class="forgot-password-link">Forgot Password?</a>
+                <button onclick="login()" type="submit" class="submit-btn">Login</button>
+                <p class="toggle-form">
+                    Don't have an account? <button type="button" id="show-signup" class="toggle-btn">Sign Up</button>
+                </p>
+            </form>
+
+            <!-- Signup Form -->
+            <form id="signup-form">
+                <div class="form-header">
+                    <h1>Create Your Shield</h1>
+                    <p>Join our community for a safer digital India</p>
+                </div>
+                 <div id="signup-message" class="message-box"></div>
+                <div class="input-group">
+                    <input type="text" id="signup-name" class="input-field" placeholder="Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="signup-email" class="input-field" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="signup-password" class="input-field" placeholder="Password" required>
+                </div>
+                <button type="submit" class="submit-btn">Create Account</button>
+                <p class="toggle-form">
+                    Already have an account? <button type="button" id="show-login-from-signup" class="toggle-btn">Login</button>
+                </p>
+            </form>
+
+            <!-- Password Reset Form -->
+            <form id="reset-form">
+                <div class="form-header">
+                    <h1>Reset Password</h1>
+                    <p>Enter your email to receive a reset link.</p>
+                </div>
+                <div id="reset-message" class="message-box"></div>
+                <div class="input-group">
+                    <input type="email" id="reset-email" class="input-field" placeholder="Email" required>
+                </div>
+                <button type="submit" class="submit-btn">Send Reset Link</button>
+                <p class="toggle-form">
+                    Remembered your password? <button type="button" id="show-login-from-reset" class="toggle-btn">Login</button>
+                </p>
+            </form>
+        </div>
+
+        <div class="privacy-info">
+            <p>🛡️ <strong>Your Digital Fortress:</strong> At DigiShield, your security is built-in, not an afterthought. Your password is encrypted from the moment you hit enter, and we use industry-leading security to protect your data. <strong>Your trust is our code.</strong></p>
+        </div>
+    </div>
+
+    <script type="module" src="login.js"></script>
+
+</body>
+</html>

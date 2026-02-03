@@ -1,0 +1,170 @@
+:root {
+            --cyber-navy: #0A192F;
+            --cyber-blue: #007BFF;
+            --neon-green: #28A745;
+            --alert-red: #DC3545;
+            --soft-white: #EAEAEA;
+            --gray-300: #d1d5db;
+            --gray-400: #9ca3af;
+            --gray-500: #6b7280;
+            --gray-900: #111827;
+            --font-family: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--cyber-navy);
+            color: var(--soft-white);
+            line-height: 1.6;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--soft-white);
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--gray-400);
+        }
+
+        #filter-container {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+        }
+
+        .filter-btn {
+            background-color: var(--gray-900);
+            color: var(--soft-white);
+            border: 1px solid var(--gray-500);
+            padding: 0.6rem 1.2rem;
+            border-radius: 20px;
+            font: 500 0.9rem var(--font-family);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover {
+            background-color: var(--gray-500);
+            border-color: var(--cyber-blue);
+        }
+
+        .filter-btn.active {
+            background-color: var(--cyber-blue);
+            color: var(--soft-white);
+            border-color: var(--cyber-blue);
+            font-weight: 700;
+        }
+
+        #news-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .news-card {
+            background-color: var(--gray-900);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid var(--gray-900);
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 123, 255, 0.2);
+            border-color: var(--cyber-blue);
+        }
+
+        .news-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: var(--gray-500);
+        }
+
+        .card-content {
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .news-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--soft-white);
+            margin-bottom: 0.75rem;
+        }
+
+        .news-description {
+            font-size: 0.95rem;
+            color: var(--gray-400);
+            flex-grow: 1;
+            margin-bottom: 1rem;
+        }
+
+        .read-more-link {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--cyber-blue);
+            font-weight: 500;
+            margin-top: auto;
+            align-self: flex-start;
+        }
+
+        .read-more-link:hover {
+            text-decoration: underline;
+        }
+
+        .status-message {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 3rem;
+            font-size: 1.2rem;
+            color: var(--gray-400);
+        }
+
+        .error {
+            color: var(--alert-red);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+            #filter-container {
+                gap: 0.5rem;
+            }
+            .filter-btn {
+                padding: 0.5rem 1rem;
+            }
+        }
